@@ -1,4 +1,4 @@
-﻿* {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -259,3 +259,35 @@ body {
     color: #d65a7b;
     margin-top: 14px;
 }
+
+/* --- Date Picker Inputs --- */
+.picker-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.cute-input {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1.5px solid #f7b2c4;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #5c3a44;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .cute-input:focus {
+        border-color: #ff6b8b;
+        box-shadow: 0 0 0 3px rgba(255, 107, 139, 0.18);
+    }
+
+    .cute-input:disabled {
+        background-color: #fff7fa;
+        color: #8c6370;
+    }
