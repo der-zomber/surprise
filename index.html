@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -33,19 +33,30 @@
                 <!-- Edit your date details below whenever you're ready -->
                 <p class="greeting">Hey Val :P,</p>
                 <p>
-                    This is your formal invitation to the date you accepted,
+                    Hope you're feeling better, here you can reschedule the date!
                 </p>
 
                 <div class="details-box">
-                    <p><strong>📅 Date:</strong> 12/27/2026 (we can reschedule if you're not feeling well dw)</p>
-                    <p><strong>⏰ Time:</strong> 3:00 PM (promise I won't be late this time)</p>
-                    <p><strong>📍 Plan:</strong> Meet me at Fulton Station :P</p>
+                    <div class="picker-group">
+                        <label for="datePicker"><strong>📅 Pick a Day:</strong></label>
+                        <input type="date" id="datePicker" class="cute-input" required />
+                    </div>
+                    <div class="picker-group">
+                        <label for="timeNote"><strong>⏰ Time / Note (optional):</strong></label>
+                        <input type="text"
+                               id="timeNote"
+                               class="cute-input"
+                               placeholder="anytime after 2pm, special request, or anything!" />
+                    </div>
+                    <p><strong>📍 Plan:</strong> Depends on the above ^ 👀</p>
                 </div>
-                <p class="invite-question">will you join me? :)</p>
+
+                <p class="invite-question">ready to lock in the new date? :) </p>
+
                 <div class="rsvp-section" id="rsvpSection">
                     <div class="rsvp-buttons">
-                        <button class="yes-btn" id="yesBtn">Yes 🍓</button>
-                        <button class="no-btn" id="noBtn">No</button>
+                        <button type="button" class="yes-btn" id="yesBtn">Lock it in 🍓 </button>
+                        <button type="button" class="no-btn" id="noBtn">I'm bailing 🙂‍↔️ </button>
                     </div>
                     <p class="rsvp-message hidden" id="rsvpMessage"></p>
                 </div>
