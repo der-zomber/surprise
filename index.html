@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You've Got a Letter 🍓</title>
+    <!-- Cute Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+
+        <!-- Closed Envelope View -->
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+                <p class="envelope-label">A little invitation for you</p>
+                <button class="open-btn" id="openBtn">Open Letter 🍓</button>
+            </div>
+        </div>
+
+        <!-- Opened Letter View -->
+        <div class="letter hidden" id="letter">
+            <div class="letter-header">
+                <span class="strawberry-icon">🍓</span>
+                <h1>You're Invited!</h1>
+            </div>
+
+            <div class="letter-content">
+                <!-- Edit your date details below whenever you're ready -->
+                <p class="greeting">Hey Val :P,</p>
+                <p>
+                    This is your formal invitation to the date you accepted,
+                </p>
+
+                <div class="details-box">
+                    <p><strong>📅 Date:</strong> 12/26/2026</p>
+                    <p><strong>⏰ Time:</strong> 3:00 PM (promise I won't be late this time)</p>
+                    <p><strong>📍 Plan:</strong> Meet me at Fulton Station :P</p>
+                </div>
+                <p class="invite-question">will you join me? :)</p>
+                <div class="rsvp-section" id="rsvpSection">
+                    <div class="rsvp-buttons">
+                        <button class="yes-btn" id="yesBtn">Yes 🍓</button>
+                        <button class="no-btn" id="noBtn">No</button>
+                    </div>
+                    <p class="rsvp-message hidden" id="rsvpMessage"></p>
+                </div>
+            </div>
+
+            <button class="close-btn" id="closeBtn">Close Letter</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
